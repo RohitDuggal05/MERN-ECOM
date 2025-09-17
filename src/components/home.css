@@ -1,0 +1,26 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap');
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+}
+
+.welcome-page {
+  height: 100vh;
+  background: linear-gradient(to right, #ff6a88, #ff99ac);
+  flex-direction: column;
+  padding: 20px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  color: #fff;
+}
+
+button:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease;
+}

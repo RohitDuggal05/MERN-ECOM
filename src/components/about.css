@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap');
+
+.about-section {
+  height: 100vh;
+  background: linear-gradient(to right, #d63384, #ff99ac);
+  font-family: 'Poppins', sans-serif;
+  padding: 40px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  color: #fff;
+}
+
+p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: auto;
+}
+
+button:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease;
+}

@@ -1,0 +1,30 @@
+/* ContactUs.css */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap');
+
+.contact-section {
+  height: 100vh;
+  background: linear-gradient(to right, #ff99ac, #d63384);
+  font-family: 'Poppins', sans-serif;
+  padding: 40px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  color: #fff;
+}
+
+input, textarea {
+  border-radius: 8px;
+  border: none;
+  padding: 12px;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+button:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease;
+}
